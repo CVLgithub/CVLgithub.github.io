@@ -313,7 +313,7 @@ function handleMainView(newView){
 
 function getCookie(cname) {
   let name = cname + "=";
-  let decodedCookie = "hash=test@REMOVED" //decodeURIComponent(document.cookie);
+  let decodedCookie = decodeURIComponent(document.cookie);
   let ca = decodedCookie.split(';');
   for(let i = 0; i <ca.length; i++) {
     let c = ca[i];
